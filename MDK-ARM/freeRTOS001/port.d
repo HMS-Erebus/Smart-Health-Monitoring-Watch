@@ -1,0 +1,12 @@
+freertos001\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c
+freertos001\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+freertos001\port.o: F:\keil_v5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stddef.h
+freertos001\port.o: F:\keil_v5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stdint.h
+freertos001\port.o: ../Core/Inc/FreeRTOSConfig.h
+freertos001\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+freertos001\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+freertos001\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+freertos001\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+freertos001\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+freertos001\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+freertos001\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

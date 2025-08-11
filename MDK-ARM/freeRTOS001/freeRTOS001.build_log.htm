@@ -1,0 +1,261 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.38.0.0
+Copyright (C) 2022 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: mao moonnsea, kaka, LIC=SDA0P-MAW2G-JJI6S-LK2ZE-CLL2Z-49CW3
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.38.0.0
+Toolchain Path:  F:\keil_v5\ARM\ARM_Compiler_5.06u7\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.38.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.1.0.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+F:\MY_game_life\freeRTOS\freeRTOS001\MDK-ARM\freeRTOS001.uvprojx
+Project File Date:  04/12/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'F:\keil_v5\ARM\ARM_Compiler_5.06u7\Bin'
+Rebuild target 'freeRTOS001'
+assembling startup_stm32f407xx.s...
+compiling tim.c...
+compiling i2c.c...
+compiling usart.c...
+compiling stm32f4xx_hal_rcc_ex.c...
+compiling main.c...
+./DRIVER_DEVICE/gsm.h(38): warning:  #1295-D: Deprecated declaration GSM_Task - give arg types
+  void GSM_Task();
+../Core/Src/main.c: 1 warning, 0 errors
+compiling stm32f4xx_hal_msp.c...
+compiling stm32f4xx_hal_rcc.c...
+compiling stm32f4xx_it.c...
+compiling spi.c...
+compiling stm32f4xx_hal_timebase_tim.c...
+compiling stm32f4xx_hal_tim_ex.c...
+compiling stm32f4xx_hal_flash.c...
+compiling freertos.c...
+./DRIVER_DEVICE/dht11.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif /* __DHT11_H */c
+./DRIVER_DEVICE/dht11.h(26): warning:  #14-D: extra text after expected end of preprocessing directive
+  #endif /* __DHT11_H */c
+./DRIVER_DEVICE/bh1750.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+./DRIVER_DEVICE/gps_parser.h(32): warning:  #1-D: last line of file ends without a newline
+  #endif
+./DRIVER_DEVICE/alarm_task.h(28): warning:  #1295-D: Deprecated declaration Alarm_Task - give arg types
+  void Alarm_Task();
+./DRIVER_DEVICE/alarm_task.h(30): warning:  #1-D: last line of file ends without a newline
+  #endif /* __ALARM_TASK_H__ */
+./DRIVER_DEVICE/oled.h(33): warning:  #1295-D: Deprecated declaration OLED_Clear - give arg types
+  void OLED_Clear();
+./DRIVER_DEVICE/oled.h(37): warning:  #1-D: last line of file ends without a newline
+  #endif
+./DRIVER_DEVICE/key.h(16): warning:  #1-D: last line of file ends without a newline
+  #endif
+./DRIVER_DEVICE/GY_906.h(59): warning:  #1295-D: Deprecated declaration SMBus_Init - give arg types
+  void SMBus_Init();
+./DRIVER_DEVICE/gsm.h(38): warning:  #1295-D: Deprecated declaration GSM_Task - give arg types
+  void GSM_Task();
+../Core/Src/freertos.c(135): warning:  #223-D: function "snprintf" declared implicitly
+              snprintf(output, sizeof(output), "[%s] %s\r\n", 
+../Core/Src/freertos.c(138): warning:  #223-D: function "strlen" declared implicitly
+              HAL_UART_Transmit(&huart1, (uint8_t*)output, strlen(output), 100);
+../Core/Src/freertos.c(47): warning:  #177-D: variable "presence_pulse"  was declared but never referenced
+  static uint8_t presence_pulse = 0;
+../Core/Src/freertos.c(48): warning:  #177-D: variable "ulRedBuffer"  was declared but never referenced
+  static uint32_t ulRedBuffer[BUFFER_SIZE];
+../Core/Src/freertos.c(49): warning:  #177-D: variable "ulIrBuffer"  was declared but never referenced
+  static uint32_t ulIrBuffer[BUFFER_SIZE];
+../Core/Src/freertos.c(50): warning:  #177-D: variable "lBufferIndex"  was declared but never referenced
+  static int32_t lBufferIndex = 0;
+../Core/Src/freertos.c: 17 warnings, 0 errors
+compiling gpio.c...
+compiling stm32f4xx_hal_tim.c...
+compiling stm32f4xx_hal_flash_ramfunc.c...
+compiling stm32f4xx_hal_i2c_ex.c...
+compiling stm32f4xx_hal_cortex.c...
+compiling system_stm32f4xx.c...
+compiling croutine.c...
+compiling stm32f4xx_hal_pwr.c...
+compiling stm32f4xx_hal_pwr_ex.c...
+compiling stm32f4xx_hal_exti.c...
+compiling list.c...
+compiling event_groups.c...
+compiling stm32f4xx_hal_dma_ex.c...
+compiling stm32f4xx_hal_flash_ex.c...
+compiling stream_buffer.c...
+compiling queue.c...
+compiling heap_4.c...
+compiling timers.c...
+compiling stm32f4xx_hal_dma.c...
+compiling stm32f4xx_hal_uart.c...
+compiling port.c...
+compiling stm32f4xx_hal_gpio.c...
+compiling stm32f4xx_hal.c...
+compiling tasks.c...
+compiling stm32f4xx_hal_spi.c...
+compiling stm32f4xx_hal_i2c.c...
+compiling algorithm.c...
+DRIVER_DEVICE\algorithm.c(356): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+      bw->v1 = (1.241106190967544882e-2*input)+(0.97517787618064910582 * bw->v0);
+DRIVER_DEVICE\algorithm.c: 1 warning, 0 errors
+compiling oled.c...
+DRIVER_DEVICE\oled.h(33): warning:  #1295-D: Deprecated declaration OLED_Clear - give arg types
+  void OLED_Clear();
+DRIVER_DEVICE\oled.h(37): warning:  #1-D: last line of file ends without a newline
+  #endif
+DRIVER_DEVICE\oled_font.h(249): warning:  #1-D: last line of file ends without a newline
+  #endif
+DRIVER_DEVICE\dht11.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif /* __DHT11_H */c
+DRIVER_DEVICE\dht11.h(26): warning:  #14-D: extra text after expected end of preprocessing directive
+  #endif /* __DHT11_H */c
+DRIVER_DEVICE\bh1750.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+DRIVER_DEVICE\gps_parser.h(32): warning:  #1-D: last line of file ends without a newline
+  #endif
+DRIVER_DEVICE\key.h(16): warning:  #1-D: last line of file ends without a newline
+  #endif
+DRIVER_DEVICE\GY_906.h(59): warning:  #1295-D: Deprecated declaration SMBus_Init - give arg types
+  void SMBus_Init();
+DRIVER_DEVICE\oled.c(209): warning:  #177-D: variable "menu_items"  was declared but never referenced
+      static const char *menu_items[MENU_MAX] = {
+DRIVER_DEVICE\oled.c(251): warning:  #223-D: function "sprintf" declared implicitly
+                  sprintf(display_buffer, "Temp:%2dC\nHumi:%2d%%", 
+DRIVER_DEVICE\oled.c(260): warning:  #223-D: function "sprintf" declared implicitly
+                  sprintf(display_buffer, "HR:%3d\nSpO2:%.1f%%",
+DRIVER_DEVICE\oled.c(268): warning:  #223-D: function "sprintf" declared implicitly
+              sprintf(display_buffer, "Light:%5d lux", BH1750_DATA);
+DRIVER_DEVICE\oled.c(304): warning:  #188-D: enumerated type mixed with another type
+                  current_menu = (current_menu > 0) ? current_menu-1 : MENU_MAX-1;
+DRIVER_DEVICE\oled.c(311): warning:  #188-D: enumerated type mixed with another type
+                  current_menu = (current_menu+1) % MENU_MAX;
+DRIVER_DEVICE\oled.c: 15 warnings, 0 errors
+compiling cmsis_os2.c...
+compiling key.c...
+DRIVER_DEVICE\key.h(16): warning:  #1-D: last line of file ends without a newline
+  #endif
+DRIVER_DEVICE\key.c(46): warning:  #1-D: last line of file ends without a newline
+  }
+DRIVER_DEVICE\key.c: 2 warnings, 0 errors
+compiling mq7.c...
+compiling bh1750.c...
+DRIVER_DEVICE\bh1750.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+DRIVER_DEVICE\bh1750.c: 1 warning, 0 errors
+compiling gps_parser.c...
+DRIVER_DEVICE\gps_parser.h(32): warning:  #1-D: last line of file ends without a newline
+  #endif
+DRIVER_DEVICE\gps_parser.c: 1 warning, 0 errors
+compiling max30102.c...
+compiling dht11.c...
+DRIVER_DEVICE\dht11.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif /* __DHT11_H */c
+DRIVER_DEVICE\dht11.h(26): warning:  #14-D: extra text after expected end of preprocessing directive
+  #endif /* __DHT11_H */c
+DRIVER_DEVICE\dht11.c: 2 warnings, 0 errors
+compiling blood.c...
+DRIVER_DEVICE\blood.c(98): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		s1[i].real=  n_denom/4.00; 
+DRIVER_DEVICE\blood.c(101): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		s2[i].real=  n_denom/4.00; 			
+DRIVER_DEVICE\blood.c(108): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		s1[i].real=  n_denom/8.00; 
+DRIVER_DEVICE\blood.c(111): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		s2[i].real=  n_denom/8.00; 
+DRIVER_DEVICE\blood.c(152): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		float sp02_num = -45.060*R*R+ 30.354 *R + 94.845;
+DRIVER_DEVICE\blood.c(179): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	SpO2 = (SpO2 > 99.99) ? 99.99:SpO2;  
+DRIVER_DEVICE\blood.c(179): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	SpO2 = (SpO2 > 99.99) ? 99.99:SpO2;  
+DRIVER_DEVICE\blood.c: 7 warnings, 0 errors
+compiling GY_906.c...
+DRIVER_DEVICE\GY_906.h(59): warning:  #1295-D: Deprecated declaration SMBus_Init - give arg types
+  void SMBus_Init();
+DRIVER_DEVICE\GY_906.c(393): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	DataTemp*=0.02;
+DRIVER_DEVICE\GY_906.c(394): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	DataTemp-=273.15;//????????
+DRIVER_DEVICE\GY_906.c(458): warning:  #1-D: last line of file ends without a newline
+  }  */
+DRIVER_DEVICE\GY_906.c: 4 warnings, 0 errors
+compiling gsm.c...
+DRIVER_DEVICE\gsm.h(38): warning:  #1295-D: Deprecated declaration GSM_Task - give arg types
+  void GSM_Task();
+DRIVER_DEVICE\alarm_task.h(28): warning:  #1295-D: Deprecated declaration Alarm_Task - give arg types
+  void Alarm_Task();
+DRIVER_DEVICE\alarm_task.h(30): warning:  #1-D: last line of file ends without a newline
+  #endif /* __ALARM_TASK_H__ */
+DRIVER_DEVICE\dht11.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif /* __DHT11_H */c
+DRIVER_DEVICE\dht11.h(26): warning:  #14-D: extra text after expected end of preprocessing directive
+  #endif /* __DHT11_H */c
+DRIVER_DEVICE\bh1750.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+DRIVER_DEVICE\GY_906.h(59): warning:  #1295-D: Deprecated declaration SMBus_Init - give arg types
+  void SMBus_Init();
+DRIVER_DEVICE\gps_parser.h(32): warning:  #1-D: last line of file ends without a newline
+  #endif
+DRIVER_DEVICE\gsm.c(14): warning:  #177-D: variable "rx_char"  was declared but never referenced
+  static uint8_t rx_char;
+DRIVER_DEVICE\gsm.c(15): warning:  #177-D: variable "rx_buffer"  was declared but never referenced
+  static char rx_buffer[256];
+DRIVER_DEVICE\gsm.c(16): warning:  #177-D: variable "rx_index"  was declared but never referenced
+  static uint16_t rx_index = 0;
+DRIVER_DEVICE\gsm.c: 11 warnings, 0 errors
+compiling alarm_task.c...
+DRIVER_DEVICE\alarm_task.h(28): warning:  #1295-D: Deprecated declaration Alarm_Task - give arg types
+  void Alarm_Task();
+DRIVER_DEVICE\alarm_task.h(30): warning:  #1-D: last line of file ends without a newline
+  #endif /* __ALARM_TASK_H__ */
+DRIVER_DEVICE\dht11.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif /* __DHT11_H */c
+DRIVER_DEVICE\dht11.h(26): warning:  #14-D: extra text after expected end of preprocessing directive
+  #endif /* __DHT11_H */c
+DRIVER_DEVICE\bh1750.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+DRIVER_DEVICE\GY_906.h(59): warning:  #1295-D: Deprecated declaration SMBus_Init - give arg types
+  void SMBus_Init();
+DRIVER_DEVICE\alarm_task.c(124): warning:  #1-D: last line of file ends without a newline
+  }
+DRIVER_DEVICE\alarm_task.c: 7 warnings, 0 errors
+linking...
+Program Size: Code=44328 RO-data=5868 RW-data=316 ZI-data=37828  
+"freeRTOS001\freeRTOS001.axf" - 0 Error(s), 69 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.9.0.pack
+                ARM.CMSIS.5.9.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.6.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F4xx_DFP.3.0.0.pack
+                Keil.STM32F4xx_DFP.3.0.0
+                STMicroelectronics STM32F4 Series Device Support
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_freeRTOS001
+  F:/keil_v5_packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.6.0
+      Include file:  CMSIS/Core/Include/tz_context.h
+Build Time Elapsed:  00:00:21
+</pre>
+</body>
+</html>
